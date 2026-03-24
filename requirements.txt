@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+scipy
+jupyter
+ipython
+plotly
+openpyxl
+requests
+intervaltree
